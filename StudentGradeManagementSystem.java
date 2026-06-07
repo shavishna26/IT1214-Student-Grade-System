@@ -3,8 +3,7 @@ import java.util.Scanner;
 public class StudentGradeManagementSystem {
 
     private static ArrayList<Student> students = new ArrayList<>();
-
-    public static void main(String[] args) {
+	public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
         int choice;
