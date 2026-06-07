@@ -1,6 +1,5 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-
 public class StudentGradeManagementSystem {
 
     private static ArrayList<Student> students = new ArrayList<>();
